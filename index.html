@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaipur Trip Planning - 4 Days Itinerary</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+    * {
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: #FFF9F0;
+    }
+    .heading-font {
+        font-family: 'Playfair Display', serif;
+    }
+    .saffron { color: #FF9933; }
+    .maroon { color: #800000; }
+    .gold { color: #D4AF37; }
+    .bg-saffron { background-color: #FF9933; }
+    .bg-maroon { background-color: #800000; }
+    .bg-gold { background-color: #D4AF37; }
+    .bg-cream { background-color: #FFF9F0; }
+    
+    .rajasthani-pattern {
+        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FF9933' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    
+    .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .accordion-content.active {
+        max-height: 5000px;
+    }
+    .accordion-icon {
+        transition: transform 0.3s ease;
+    }
+    .accordion-icon.rotate {
+        transform: rotate(180deg);
+    }
+    
+    .card-hover {
+        transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    }
+    
+    @media print {
+        .no-print {
+            display: none !important;
+        }
+        .accordion-content {
+            max-height: none !important;
+            overflow: visible !important;
+        }
+        .page-break {
+            page-break-before: always;
+        }
+        body {
+            background: white;
+        }
+        .card-hover {
+            box-shadow: none;
+            border: 1px solid #e5e7eb;
+        }
+    }
+    
+    @media (max-width: 390px) {
+        .text-3xl { font-size: 1.5rem; }
+        .text-2xl { font-size: 1.25rem; }
+    }
+</style>
+</head>
+<body class="rajasthani-pattern">
+
+<!-- Navigation -->
+<nav class="bg-white/90 backdrop-blur-md shadow-md sticky top-0 z-50 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-gopuram maroon text-2xl"></i>
+                <span class="heading-font text-xl font-bold maroon">Jaipur Trip</span>
+            </div>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#page1" class="text-gray-700 hover:text-[#FF9933] transition">Overview</a>
+                <a href="#page2" class="text-gray-700 hover:text-[#FF9933] transition">Day 1-2</a>
+                <a href="#page3" class="text-gray-700 hover:text-[#FF9933] transition">Day 3</a>
+                <a href="#page4" class="text-gray-700 hover:text-[#FF9933] transition">Day 4</a>
+            </div>
+            <button onclick="window.print()" class="bg-saffron text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#e88824] transition">
+                <i class="fa-solid fa-print mr-2"></i>Print
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Page 1: Header -->
+<section id="page1" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+        <div class="bg-gradient-to-r from-[#800000] via-[#FF9933] to-[#D4AF37] p-8 sm:p-12 text-white text-center">
+            <h1 class="heading-font text-4xl sm:text-5xl font-bold mb-3">Jaipur: The Pink City</h1>
+            <p class="text-lg opacity-95">4 Days Royal Rajasthani Experience</p>
+            <div class="flex flex-wrap justify-center gap-4 mt-6 text-sm">
+                <span class="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa-solid fa-calendar mr-2"></i>4 Days / 3 Nights
+                </span>
+                <span class="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa-solid fa-users mr-2"></i>Family Trip
+                </span>
+                <span class="bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm">
+                    <i class="fa-solid fa-location-dot mr-2"></i>Rajasthan, India
+                </span>
+            </div>
+        </div>
+        <div class="p-6 sm:p-8">
+            <h2 class="heading-font text-2xl font-bold maroon mb-4">Trip Highlights</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="flex items-start gap-3 p-4 bg-cream rounded-xl">
+                    <i class="fa-solid fa-landmark saffron text-xl mt-1"></i>
+                    <div>
+                        <h3 class="font-semibold text-sm">Royal Forts</h3>
+                        <p class="text-xs text-gray-600">Amer, Jaigarh, Nahargarh</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-cream rounded-xl">
+                    <i class="fa-solid fa-bag-shopping saffron text-xl mt-1"></i>
+                    <div>
+                        <h3 class="font-semibold text-sm">Shopping</h3>
+                        <p class="text-xs text-gray-600">Johari & Bapu Bazaar</p>
+                    </div>
+                <div class="flex items-start gap-3 p-4 bg-cream rounded-xl">
+                    <i class="fa-solid fa-utensils saffron text-xl mt-1"></i>
+                    <div>
+                        <h3 class="font-semibold text-sm">Cuisine</h3>
+                        <p class="text-xs text-gray-600">Dal Baati, Laal Maas</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 p-4 bg-cream rounded-xl">
+                    <i class="fa-solid fa-camera saffron text-xl mt-1"></i>
+                    <div>
+                        <h3 class="font-semibold text-sm">Photo Spots</h3>
+                        <p class="text-xs text-gray-600">Hawa Mahal, Jal Mahal</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Page 2: Day 1 & 2 -->
+<section id="page2" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <h2 class="heading-font text-3xl font-bold maroon mb-6 flex items-center gap-3">
+        <span class="bg-saffron text-white w-10 h-10 rounded-full flex items-center justify-center text-xl">1</span>
+        Day 1 & 2 - Forts & City Palace
+    </h2>
+    <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+            <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-sun gold"></i> Day 1 - Arrival & City Tour
+            </h3>
+            <ul class="space-y-3 text-sm text-gray-700">
+                <li class="flex gap-3"><span class="font-semibold maroon">9:00 AM:</span> Land at Jaipur Airport, hotel check-in</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">11:00 AM:</span> City Palace & Jantar Mantar</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">2:00 PM:</span> Lunch at LMB - Dal Baati Churma</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">4:00 PM:</span> Hawa Mahal photo stop</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">6:00 PM:</span> Johari Bazaar shopping</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">8:00 PM:</span> Dinner at Chokhi Dhani</li>
+            </ul>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+            <h3 class="font-bold text-lg mb-3 flex items-center gap-2">
+                <i class="fa-solid fa-fort-awesome gold"></i> Day 2 - Fort Circuit
+            </h3>
+            <ul class="space-y-3 text-sm text-gray-700">
+                <li class="flex gap-3"><span class="font-semibold maroon">8:00 AM:</span> Early breakfast, head to Amer Fort</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">9:00 AM:</span> Amer Fort + Elephant/JEEP ride</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">12:00 PM:</span> Jaigarh Fort - World's largest cannon</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">2:00 PM:</span> Lunch at 1135 AD Restaurant</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">4:00 PM:</span> Nahargarh Fort sunset view</li>
+                <li class="flex gap-3"><span class="font-semibold maroon">7:30 PM:</span> Dinner at Padao Restaurant</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Page 3: Day 3 -->
+<section id="page3" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 page-break">
+    <h2 class="heading-font text-3xl font-bold maroon mb-6 flex items-center gap-3">
+        <span class="bg-saffron text-white w-10 h-10 rounded-full flex items-center justify-center text-xl">3</span>
+        Day 3 - Culture & Shopping
+    </h2>
+    <div class="bg-white rounded-xl shadow-lg p-6 sm:p-8 card-hover">
+        <div class="grid md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-palette saffron"></i> Morning - Museums
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-700">
+                    <li class="flex gap-3"><span class="font-semibold maroon">9:00 AM:</span> Albert Hall Museum</li>
+                    <li class="flex gap-3"><span class="font-semibold maroon">11:00 AM:</span> Anokhi Museum of Hand Printing</li>
+                    <li class="flex gap-3"><span class="font-semibold maroon">1:00 PM:</span> Lunch at Cafe Palladio</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-bag-shopping saffron"></i> Evening - Shopping
+                </h3>
+                <ul class="space-y-3 text-sm text-gray-700">
+                    <li class="flex gap-3"><span class="font-semibold maroon">3:00 PM:</span> Bapu Bazaar - Textiles & Mojaris</li>
+                    <li class="flex gap-3"><span class="font-semibold maroon">5:00 PM:</span> Tripolia Bazaar - Lac bangles</li>
+                    <li class="flex gap-3"><span class="font-semibold maroon">8:00 PM:</span> Dinner at Suvarna Mahal, Rambagh</li>
+                </ul>
+            </div>
+        </div>
+        <div class="mt-6 p-4 bg-amber-50 border-l-4 border-[#D4AF37] rounded">
+            <p class="text-sm text-gray-700"><i class="fa-solid fa-lightbulb gold mr-2"></i><span class="font-semibold">Pro Tip:</span> Bargain at bazaars! Start at 40% of quoted price. Carry cash for street shopping.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Page 4: Day 4 + Food + Hotels - Collapsible -->
+<section id="page4" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 page-break">
+    <div class="flex flex-wrap justify-between items-center mb-6 gap-4">
+        <h2 class="heading-font text-3xl font-bold maroon flex items-center gap-3">
+            <span class="bg-saffron text-white w-10 h-10 rounded-full flex items-center justify-center text-xl">4</span>
+            Day 4 & Trip Details
+        </h2>
+        <button id="expandAllBtn" onclick="toggleAllAccordions()" class="no-print bg-maroon text-white px-5 py-2.5 rounded-lg text-sm font-medium hover:bg-[#600000] transition shadow-md">
+            <i class="fa-solid fa-expand mr-2"></i>Expand All
+        </button>
+    </div>
+
+    <div class="space-y-4">
+        <!-- Accordion 1: Day 4 Itinerary -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <button onclick="toggleAccordion('acc1')" class="w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-plane-departure saffron text-xl"></i>
+                    <h3 class="font-bold text-lg maroon">Day 4 - Departure Day Itinerary</h3>
+                </div>
+                <i id="icon-acc1" class="fa-solid fa-chevron-down accordion-icon text-gray-400"></i>
+            </button>
+            <div id="acc1" class="accordion-content">
+                <div class="px-6 pb-6 border-t border-gray-100">
+                    <ul class="space-y-3 text-sm text-gray-700 mt-4">
+                        <li class="flex gap-3"><span class="font-semibold maroon">8:00 AM:</span> Breakfast at hotel + checkout</li>
+                        <li class="flex gap-3"><span class="font-semibold maroon">9:30 AM:</span> Jal Mahal photo stop - No entry inside</li>
+                        <li class="flex gap-3"><span class="font-semibold maroon">10:30 AM:</span> Galtaji Temple / Monkey Temple visit</li>
+                        <li class="flex gap-3"><span class="font-semibold maroon">12:00 PM:</span> Last minute shopping at MI Road</li>
+                        <li class="flex gap-3"><span class="font-semibold maroon">1:30 PM:</span> Lunch at Rawat Mishtan Bhandar - Pyaz Kachori</li>
+                        <li class="flex gap-3"><span class="font-semibold maroon">3:30 PM:</span> Head to Jaipur Airport for departure</li>
+                    </ul>
+                    <div class="mt-4 p-3 bg-blue-50 border-l-4 border-blue-400 rounded text-sm">
+                        <i class="fa-solid fa-suitcase-rolling text-blue-600 mr-2"></i>Keep 2 hours buffer for airport. Pre-book cab through hotel.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accordion 2: Food Spots -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <button onclick="toggleAccordion('acc2')" class="w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-utensils saffron text-xl"></i>
+                    <h3 class="font-bold text-lg maroon">Must-Try Food Spots in Jaipur</h3>
+                </div>
+                <i id="icon-acc2" class="fa-solid fa-chevron-down accordion-icon text-gray-400"></i>
+            </button>
+            <div id="acc2" class="accordion-content">
+                <div class="px-6 pb-6 border-t border-gray-100">
+                    <div class="grid sm:grid-cols-2 gap-4 mt-4">
+                        <div class="p-4 bg-cream rounded-lg">
+                            <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-star gold text-xs"></i>Lakshmi Mishthan Bhandar
+                            </h4>
+                            <p class="text-xs text-gray-600">Famous for: Dal Baati Churma, Ghewar</p>
+                            <p class="text-xs text-gray-500 mt-1">Johari Bazaar | ₹400 for two</p>
+                        </div>
+                        <div class="p-4 bg-cream rounded-lg">
+                            <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-star gold text-xs"></i>Chokhi Dhani Village
+                            </h4>
+                            <p class="text-xs text-gray-600">Famous for: Rajasthani Thali, folk dance</p>
+                            <p class="text-xs text-gray-500 mt-1">Tonk Road | ₹900 per person</p>
+                        </div>
+                        <div class="p-4 bg-cream rounded-lg">
+                            <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-star gold text-xs"></i>Rawat Mishtan Bhandar
+                            </h4>
+                            <p class="text-xs text-gray-600">Famous for: Pyaz Kachori, Mawa Kachori</p>
+                            <p class="text-xs text-gray-500 mt-1">Station Road | ₹200 for two</p>
+                        </div>
+                        <div class="p-4 bg-cream rounded-lg">
+                            <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-star gold text-xs"></i>1135 AD Restaurant
+                            </h4>
+                            <p class="text-xs text-gray-600">Famous for: Royal dining in Amer Fort</p>
+                            <p class="text-xs text-gray-500 mt-1">Amer Fort | ₹2500 for two</p>
+                        </div>
+                        <div class="p-4 bg-cream rounded-lg">
+                            <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-star gold text-xs"></i>Suvarna Mahal
+                            </h4>
+                            <p class="text-xs text-gray-600">Famous for: Luxury dining, Laal Maas</p>
+                            <p class="text-xs text-gray-500 mt-1">Rambagh Palace | ₹5000 for two</p>
+                        </div>
+                        <div class="p-4 bg-cream rounded-lg">
+                            <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-star gold text-xs"></i>Tapri Central
+                            </h4>
+                            <p class="text-xs text-gray-600">Famous for: Chai, rooftop view</p>
+                            <p class="text-xs text-gray-500 mt-1">C-Scheme | ₹600 for two</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Accordion 3: Hotel/Stay Details -->
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+            <button onclick="toggleAccordion('acc3')" class="w-full flex justify-between items-center p-6 text-left hover:bg-gray-50 transition">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-hotel saffron text-xl"></i>
+                    <h3 class="font-bold text-lg maroon">Hotel & Stay Recommendations</h3>
+                </div>
+                <i id="icon-acc3" class="fa-solid fa-chevron-down accordion-icon text-gray-400"></i>
+            </button>
+            <div id="acc3" class="accordion-content">
+                <div class="px-6 pb-6 border-t border-gray-100">
+                    <div class="space-y-4 mt-4">
+                        <div class="border-l-4 border-[#D4AF37] pl-4">
+                            <h4 class="font-semibold text-sm mb-1">Luxury Heritage - 5 Star</h4>
+                            <p class="text-xs text-gray-700 mb-1"><span class="font-medium">Rambagh Palace, Taj</span> - ₹25,000+/night</p>
+                            <p class="text-xs text-gray-600">Former royal residence, impeccable service, polo bar</p>
+                        </div>
+                        <div class="border-l-4 border-[#FF9933] pl-4">
+                            <h4 class="font-semibold text-sm mb-1">Boutique Heritage - 4 Star</h4>
+                            <p class="text-xs text-gray-700 mb-1"><span class="font-medium">Samode Haveli</span> - ₹12,000+/night</p>
+                            <p class="text-xs text-gray-600">475-year-old haveli, rooftop pool, central location</p>
+                        </div>
+                        <div class="border-l-4 border-[#800000] pl-4">
+                            <h4 class="font-semibold text-sm mb-1">Mid-Range Comfort - 3 Star</h4>
+                            <p class="text-xs text-gray-700 mb-1"><span class="font-medium">Umaid Mahal, Hotel Pearl Palace</span> - ₹4,000+/night</p>
+                            <p class="text-xs text-gray-600">Heritage charm, rooftop restaurants, great value</p>
+                        </div>
+                        <div class="border-l-4 border-gray-400 pl-4">
+                            <h4 class="font-semibold text-sm mb-1">Budget Stay</h4>
+                            <p class="text-xs text-gray-700 mb-1"><span class="font-medium">Zostel Jaipur, Moustache Hostel</span> - ₹800+/night</p>
+                            <p class="text-xs text-gray-600">Backpacker friendly, dorms + private rooms</p>
+                        </div>
+                    </div>
+                    <div class="mt-5 p-4 bg-amber-50 border border-amber-200 rounded-lg">
+                        <h4 class="font-semibold text-sm mb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot maroon"></i>Best Areas to Stay
+                        </h4>
+                        <ul class="text-xs text-gray-700 space-y-1">
+                            <li><span class="font-medium">C-Scheme:</span> Modern area, cafes, central to all attractions</li>
+                            <li><span class="font-medium">MI Road:</span> Shopping hub, near Railway Station</li>
+                            <li><span class="font-medium">Bani Park:</span> Quieter, residential, good restaurants</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-maroon text-white mt-12 py-8 no-print">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="heading-font text-lg mb-2">Padharo Mhare Des! 🙏</p>
+        <p class="text-sm opacity-80">Have a wonderful trip to Jaipur</p>
+        <div class="flex justify-center gap-6 mt-4 text-xs">
+            <span><i class="fa-solid fa-phone mr-1"></i> Tourist Helpline: 1363</span>
+            <span><i class="fa-solid fa-ambulance mr-1"></i> Emergency: 112</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    let allExpanded = false;
+    
+    function toggleAccordion(id) {
+        const content = document.getElementById(id);
+        const icon = document.getElementById('icon-' + id);
+        
+        content.classList.toggle('active');
+        icon.classList.toggle('rotate');
+        
+        checkAllState();
+    }
+    
+    function toggleAllAccordions() {
+        const accordions = ['acc1', 'acc2', 'acc3'];
+        const btn = document.getElementById('expandAllBtn');
+        
+        allExpanded = !allExpanded;
+        
+        accordions.forEach(id => {
+            const content = document.getElementById(id);
+            const icon = document.getElementById('icon-' + id);
+            
+            if (allExpanded) {
+                content.classList.add('active');
+                icon.classList.add('rotate');
+            } else {
+                content.classList.remove('active');
+                icon.classList.remove('rotate');
+            }
+        });
+        
+        btn.innerHTML = allExpanded 
+            ? '<i class="fa-solid fa-compress mr-2"></i>Collapse All' 
+            : '<i class="fa-solid fa-expand mr-2"></i>Expand All';
+    }
+    
+    function checkAllState() {
+        const accordions = ['acc1', 'acc2', 'acc3'];
+        const btn = document.getElementById('expandAllBtn');
+        const allOpen = accordions.every(id => 
+            document.getElementById(id).classList.contains('active')
+        );
+        
+        allExpanded = allOpen;
+        btn.innerHTML = allExpanded 
+            ? '<i class="fa-solid fa-compress mr-2"></i>Collapse All' 
+            : '<i class="fa-solid fa-expand mr-2"></i>Expand All';
+    }
+    
+    // Smooth scroll for nav links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+
+<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
+</body>
+</html>
